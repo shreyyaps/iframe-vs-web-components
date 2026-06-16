@@ -1,0 +1,8 @@
+# OS / editor
+.DS_Store
+*.log
+
+# Safety net (each Angular project also has its own .gitignore)
+**/node_modules/
+**/dist/
+**/.angular/

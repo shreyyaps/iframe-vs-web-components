@@ -1,0 +1,10 @@
+/*
+ * Intentionally minimal. Tailwind is NOT imported globally here — it lives in
+ * the root component's stylesheet (src/app/app.css) so it is encapsulated inside
+ * the Shadow DOM. This global file only styles the standalone dev page chrome.
+ */
+html,
+body {
+  margin: 0;
+  background: #0f1620;
+}

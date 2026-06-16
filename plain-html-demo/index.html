@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Plain HTML embed — no framework</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #fafafa; color: #111; }
+    .banner { background: #111; color: #fff; padding: 16px 24px; }
+    .banner code { background: #333; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <h1>Just plain HTML 👋</h1>
+    <p>No Angular, no React, no build step on this page. The marketplace below is the
+      same Angular Web Component, loaded with a single <code>&lt;script&gt;</code> tag.</p>
+  </div>
+
+  <!-- 1. Load the bundle the marketplace app publishes on port 4300 -->
+  <script src="http://localhost:4300/main.js" type="module"></script>
+
+  <!-- 2. Use it like any HTML element -->
+  <marketplace-widget theme="dark" customer-id="PLAIN-HTML-007"></marketplace-widget>
+</body>
+</html>

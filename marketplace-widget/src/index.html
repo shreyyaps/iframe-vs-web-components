@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Marketplace Widget — standalone</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body style="margin:0;background:#0f1620;">
+  <!--
+    When run standalone (`npm start` / ng serve) the app renders here exactly
+    the same way it will inside the host. main.ts registers <marketplace-widget>,
+    so the custom element below upgrades and boots the whole Angular app.
+  -->
+  <marketplace-widget theme="dark" customer-id="DEMO-STANDALONE"></marketplace-widget>
+</body>
+</html>

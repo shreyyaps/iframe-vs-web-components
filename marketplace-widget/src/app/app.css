@@ -1,0 +1,15 @@
+/*
+ * Tailwind is imported HERE — inside the root component's stylesheet — instead
+ * of the global styles.css. Because <app-root> uses ViewEncapsulation.ShadowDom,
+ * this compiled CSS is injected into the component's shadow root, so every
+ * utility class is available to the whole widget while staying fully isolated
+ * from the host page.
+ */
+@import 'tailwindcss';
+
+/* Scan every template (incl. inline templates in .ts) under src/ for classes. */
+@source '../**/*.{html,ts}';
+
+:host {
+  display: block;
+}

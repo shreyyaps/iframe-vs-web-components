@@ -16,6 +16,46 @@ and **one tag name** (`<marketplace-widget>`).
 
 ---
 
+## Quickstart
+
+**Prerequisites:** Node.js 20+ and npm. You'll use two terminals.
+
+```bash
+# 0. clone
+git clone git@github.com:shreyyaps/iframe-vs-web-components.git
+cd iframe-vs-web-components
+
+# 1. install dependencies (each app is independent)
+cd marketplace-widget && npm install && cd ..
+cd host-app          && npm install && cd ..
+```
+
+```bash
+# 2. Terminal 1 — build + serve the Web Component bundle on :4300 (with CORS)
+cd marketplace-widget
+npm run serve:elements        # -> http://localhost:4300/main.js
+```
+
+```bash
+# 3. Terminal 2 — run the corporate host site on :4200
+cd host-app
+npm start                     # -> http://localhost:4200
+```
+
+Then open:
+
+- **http://localhost:4200** — host home page; the marketplace renders inside `<marketplace-widget>`.
+- **http://localhost:4200/performance** — the Performance Lab (Web Component vs iframe, N instances).
+- **http://localhost:4300** — the marketplace running standalone.
+- `plain-html-demo/index.html` — open in a browser (while :4300 is up) to see it work with zero framework.
+
+> Note: the marketplace is consumed as a **built bundle** (`npm run serve:elements` = build + a
+> CORS-enabled static server). That's required so the host can load a single `main.js` cross-origin.
+> For day-to-day development of the marketplace itself you can also just run `npm start` (`ng serve`)
+> inside `marketplace-widget`.
+
+---
+
 ## 1. How the two apps were created
 
 ```bash
